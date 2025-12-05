@@ -1,0 +1,44 @@
+siigo:
+  base_url: "https://siigonube.siigo.com/#/login"
+  selectors:
+    login_email_label_regex: 'Correo electrónico'
+    login_password_label_regex: 'Contraseña'
+    login_continue_button_regex: 'Continuar'
+    totp_input_label_regex: "(?i)C[oó]digo|Token|Autenticaci[oó]n"
+    totp_verify_button_regex: "(?i)Verificar|Continuar|Ingresar|Confirmar"
+    create_button_text_regex: "Crear"
+    quote_menu_text_regex: "Cotización"
+    new_quote_heading_regex: 'Nueva Cotización'
+    client_input_by_label: "Cliente"
+    client_suggestion_role: "option"
+    cancel_button_text: "Cancelar"
+    item_row_selector: "table tbody tr"
+    item_producto_cell_input: "input[placeholder='Buscar'], input[aria-label*='Producto'], input[type='text']"
+    item_desc_cell: "td:nth-child(3)"
+    item_desc_input: "textarea, input[type='text'], div[contenteditable='true']"
+    item_qty_input: "input[aria-label*='Cant'], input[name*='Cant'], input[type='number']"
+    item_unit_value_input: "input[aria-label*='Valor Unitario'], input[name*='Valor Unitario'], input[type='text']"
+    save_button_text_regex: 'Guardar'
+  timeouts:
+    page: 50000
+    locator: 25000
+  behavior:
+    auto_login: true
+    wait_after_submit_ms: 6000
+    totp_enabled: false
+    stop_after_client_selection: false
+    only_first_item: false
+    stop_before_save: false
+    prefer_product_option_contains: "otro"
+    wait_after_typing_product_ms: 150
+    edit_unit_price: false
+paths:
+  inbox: "./inbox"
+  processed: "./processed"
+  downloads: "./downloads"
+  logs: "./logs"
+  user_data_dir: "./.user-data"
+run:
+  headless: false
+  wait_after_login_ms: 6000
+  wait_between_steps_ms: 150

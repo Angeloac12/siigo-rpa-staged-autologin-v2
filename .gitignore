@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# Playwright/Selenium profiles (NO versionar)
+.user-data/
+playwright/.cache/
+chromium/
+chrome-profile/
+profile/
+
+# Logs & outputs
+logs/
+downloads/
+out/
+output/
+*.log
+*.zip
+*.csv
+
+# OS
+.DS_Store
